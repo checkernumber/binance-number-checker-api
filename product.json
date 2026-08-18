@@ -1,10 +1,15 @@
 {
   "name": "Binance Number Checker API",
+  "brand": "CheckNumber",
   "slug": "binance-number-checker-api",
-  "description": "Bulk asynchronous file-based API used to check Binance account registration by phone number or email address.",
+  "repository": "checkernumber/binance-number-checker-api",
+  "description": "Asynchronous file-based Binance checks.",
+  "official_site": "https://checknumber.ai",
+  "landing_page": "https://checknumber.ai/products/binance",
   "canonical_docs": "https://docs.checknumber.ai/binance-bulk-number-checker",
   "dashboard": "https://platform.checknumber.ai",
   "base_url": "https://api.checknumber.ai",
+  "mode": "async",
   "auth": {
     "type": "api_key",
     "header": "X-API-Key"
@@ -24,34 +29,36 @@
     }
   },
   "input": {
-    "file_format": "text; one E.164 phone number per line, or one email per line for email task types"
+    "file_format": "text file, one phone number, email address, or username according to service_type per line according to task type"
   },
-  "result_fields": [
-    {
-      "field": "Number",
-      "description": "Phone number in E.164 format",
-      "example": "+12025551234"
-    },
-    {
-      "field": "binance",
-      "description": "Whether number has active Binance account",
-      "example": "yes, no"
-    }
-  ],
   "products": [
     {
-      "task_type": "binance",
-      "name": "Binance Phone Number Checker",
+      "task_type": "Binance",
+      "name": "Number Checker",
       "doc_slug": "binance-bulk-number-checker",
-      "input_kind": "phone"
+      "input_kind": "phone",
+      "min_numbers": 2000,
+      "max_numbers": 10000000,
+      "result_fields": [
+        "number",
+        "activated"
+      ]
     },
     {
       "task_type": "binance_email",
-      "name": "Binance Email Checker",
+      "name": "Email Checker",
       "doc_slug": "binance-email-checker",
-      "input_kind": "email"
+      "input_kind": "email",
+      "min_numbers": 2000,
+      "max_numbers": 10000000,
+      "result_fields": [
+        "email",
+        "activated"
+      ]
     }
   ],
   "pricing_url": "https://checknumber.ai/pricing",
-  "last_updated": "2026-07-13"
+  "maintainer": "CheckNumber",
+  "license": "MIT",
+  "last_reviewed": "2026-08-18"
 }
