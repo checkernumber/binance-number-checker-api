@@ -1,9 +1,8 @@
 # CheckNumber Binance Number Checker API
-> Official integration context generated from the checked API expansion manifest.
+CheckNumber Binance Number Checker API documentation and asynchronous file-based examples for authorized phone number checks.
 
 ## Canonical resources
 - [Binance](https://docs.checknumber.ai/binance-bulk-number-checker)
-- [binance_email](https://docs.checknumber.ai/binance-email-checker)
 
 ## Contract facts
 - API base URL: https://api.checknumber.ai
@@ -14,14 +13,13 @@
 
 ## Products
 - `Binance`: Number Checker · input `phone` · fields: number, activated
-- `binance_email`: Email Checker · input `email` · fields: email, activated
 
 ## Safety
 - Process only identifiers you are authorized to verify.
 - Do not expose API keys in browser code or commit secrets.
 - An undetermined result is not a confirmed negative.
 
-Last reviewed: 2026-10-30.
+Documentation updated: 2026-12-14.
 
 
 ## Upload and billing limits verified 2026-10-30
@@ -29,6 +27,5 @@ Last reviewed: 2026-10-30.
 | Task type | Minimum upload | Maximum upload | Minimum billable quantity |
 | --- | ---: | ---: | ---: |
 | `Binance` | 1 | 10,000,000 | 1,000 |
-| `binance_email` | 1 | 10,000,000 | 1,000 |
 
 Upload minimum and minimum billable quantity are different. A smaller accepted upload can still be billed at the stated minimum. Zero means no billing floor. A wholly failed/unprocessed task is not charged a fabricated minimum. Check current account pricing before submitting.

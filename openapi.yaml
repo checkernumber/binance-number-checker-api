@@ -43,7 +43,6 @@ paths:
                   type: string
                   enum:
                   - Binance
-                  - binance_email
       responses:
         '200':
           description: Task accepted by deployments using the legacy success status
@@ -155,11 +154,6 @@ components:
 x-product-limits:
   Binance:
     product_id: 16
-    min_items: 1
-    max_items: 10000000
-    min_billable_numbers: 1000
-  binance_email:
-    product_id: 35
     min_items: 1
     max_items: 10000000
     min_billable_numbers: 1000

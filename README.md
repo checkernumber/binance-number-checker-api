@@ -1,6 +1,6 @@
 # Binance Number Checker API — official examples | CheckNumber
 
-This repository documents the CheckNumber Binance Number Checker API integration contract using facts from the expansion manifest.
+CheckNumber Binance Number Checker API documentation and asynchronous file-based examples for authorized phone number checks.
 
 - Product page: https://checknumber.ai/products/binance
 - API base URL: `https://api.checknumber.ai`
@@ -22,7 +22,6 @@ curl -X POST "https://api.checknumber.ai/v1/gettasks" -H "X-API-Key: ${CHECKNUMB
 | Code | Name | Input | Limits | Result fields | Documentation |
 | --- | --- | --- | --- | --- | --- |
 | `Binance` | Number Checker | phone | 1–10,000,000 rows | `number, activated` | [docs](https://docs.checknumber.ai/binance-bulk-number-checker) |
-| `binance_email` | Email Checker | email | 1–10,000,000 rows | `email, activated` | [docs](https://docs.checknumber.ai/binance-email-checker) |
 
 ## Response and boundaries
 
@@ -38,11 +37,10 @@ Seven self-contained examples are provided under `examples/`: Python, Node.js, G
 ## Official resources
 
 - `Binance`: https://docs.checknumber.ai/binance-bulk-number-checker
-- `binance_email`: https://docs.checknumber.ai/binance-email-checker
 - Pricing: https://checknumber.ai/pricing
 - OpenAPI contract: [openapi.yaml](openapi.yaml)
 
-Last reviewed: 2026-10-30.
+Documentation updated: 2026-12-14.
 
 
 ## Upload and billing limits verified 2026-10-30
@@ -50,6 +48,5 @@ Last reviewed: 2026-10-30.
 | Task type | Minimum upload | Maximum upload | Minimum billable quantity |
 | --- | ---: | ---: | ---: |
 | `Binance` | 1 | 10,000,000 | 1,000 |
-| `binance_email` | 1 | 10,000,000 | 1,000 |
 
 Upload minimum and minimum billable quantity are different. A smaller accepted upload can still be billed at the stated minimum. Zero means no billing floor. A wholly failed/unprocessed task is not charged a fabricated minimum. Check current account pricing before submitting.
